@@ -1,0 +1,1230 @@
+[
+  {
+    "slug": "nonveg-chicken-lollypop-oil-fry",
+    "name": "Chicken Lollypop Oil Fry",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 220
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-lollypop-oil-fry.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-lollypop-masala",
+    "name": "Chicken Lollypop Masala",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 150
+      },
+      {
+        "label": "Full",
+        "price": 240
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-lollypop-masala.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-chilly-dry",
+    "name": "Chicken Chilly Dry",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-chilly-dry.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-chilly-gravy",
+    "name": "Chicken Chilly Gravy",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 220
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-chilly-gravy.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-65",
+    "name": "Chicken 65",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 200
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-65.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-garlic",
+    "name": "Chicken Garlic",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-garlic.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-hongkong",
+    "name": "Chicken Hongkong",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-hongkong.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-crispy",
+    "name": "Chicken Crispy",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 220
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-crispy.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-chinese-bhel",
+    "name": "Chicken Chinese Bhel",
+    "type": "nonveg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 150
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-chinese-bhel.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-manchow-soup",
+    "name": "Chicken Manchow Soup",
+    "type": "nonveg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 80
+      },
+      {
+        "label": "Full",
+        "price": 120
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-manchow-soup.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-hot-and-sour-soup",
+    "name": "Chicken Hot & Sour Soup",
+    "type": "nonveg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 80
+      },
+      {
+        "label": "Full",
+        "price": 120
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-hot-and-sour-soup.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-noodles-soup",
+    "name": "Chicken Noodles Soup",
+    "type": "nonveg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 90
+      },
+      {
+        "label": "Full",
+        "price": 130
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-noodles-soup.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-garlic-soup",
+    "name": "Chicken Garlic Soup",
+    "type": "nonveg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 90
+      },
+      {
+        "label": "Full",
+        "price": 120
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-garlic-soup.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 100
+      },
+      {
+        "label": "Full",
+        "price": 150
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-fried-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-schezwan-rice",
+    "name": "Chicken Schezwan Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 110
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-schezwan-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-combination-rice",
+    "name": "Chicken Combination Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 110
+      },
+      {
+        "label": "Full",
+        "price": 160
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-combination-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-triple-rice",
+    "name": "Chicken Triple Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 150
+      },
+      {
+        "label": "Full",
+        "price": 200
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-triple-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-hong-kong-rice",
+    "name": "Chicken Hong Kong Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-hong-kong-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-singapore-rice",
+    "name": "Chicken Singapore Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-singapore-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-malaysian-rice",
+    "name": "Chicken Malaysian Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-malaysian-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-garlic-rice",
+    "name": "Chicken Garlic Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-garlic-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-manchurian-rice",
+    "name": "Chicken Manchurian Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-manchurian-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-thousand-rice",
+    "name": "Chicken Thousand Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 270
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-thousand-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-packing-rice",
+    "name": "Chicken Packing Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 270
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-packing-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-lollipop-rice",
+    "name": "Chicken Lollipop Rice",
+    "type": "nonveg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 260
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-lollipop-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-fried-noodle",
+    "name": "Chicken Fried Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 100
+      },
+      {
+        "label": "Full",
+        "price": 150
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-fried-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-schezwan-noodle",
+    "name": "Chicken Schezwan Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 110
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-schezwan-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-triple-noodle",
+    "name": "Chicken Triple Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 150
+      },
+      {
+        "label": "Full",
+        "price": 200
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-triple-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-hong-kong-noodle",
+    "name": "Chicken Hong Kong Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-hong-kong-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-singapore-noodle",
+    "name": "Chicken Singapore Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-singapore-noodle.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-malaysian-noodle",
+    "name": "Chicken Malaysian Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-malaysian-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-garlic-noodle",
+    "name": "Chicken Garlic Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-garlic-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-manchurian-noodle",
+    "name": "Chicken Manchurian Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 140
+      },
+      {
+        "label": "Full",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/nonveg-chicken-manchurian-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-packing-noodle",
+    "name": "Chicken Packing Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 270
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-packing-noodle.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "nonveg-chicken-lollipop-noodle",
+    "name": "Chicken Lollipop Noodle",
+    "type": "nonveg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 260
+      }
+    ],
+    "image": "/dishes/nonveg-chicken-lollipop-noodle.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-manchurian-dry",
+    "name": "Manchurian Dry",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 90
+      },
+      {
+        "label": "Full",
+        "price": 130
+      }
+    ],
+    "image": "/dishes/menu/veg-manchurian-dry.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-manchurian-gravy",
+    "name": "Manchurian Gravy",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 100
+      },
+      {
+        "label": "Full",
+        "price": 140
+      }
+    ],
+    "image": "/dishes/menu/veg-manchurian-gravy.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-paneer-chilly-dry",
+    "name": "Paneer Chilly Dry",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/veg-paneer-chilly-dry.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-paneer-chilli-gravy",
+    "name": "Paneer Chilli Gravy",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 190
+      }
+    ],
+    "image": "/dishes/menu/veg-paneer-chilli-gravy.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-paneer-crispy",
+    "name": "Paneer Crispy",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 200
+      }
+    ],
+    "image": "/dishes/menu/veg-paneer-crispy.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-hot-chinese-bhel",
+    "name": "Hot Chinese Bhel",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 120
+      }
+    ],
+    "image": "/dishes/menu/veg-hot-chinese-bhel.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-crispy",
+    "name": "Veg Crispy",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-crispy.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-chilli-potato",
+    "name": "Chilli Potato",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 140
+      }
+    ],
+    "image": "/dishes/menu/veg-chilli-potato.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-crispy-babycorn",
+    "name": "Crispy Babycorn",
+    "type": "veg",
+    "category": "Starters",
+    "categoryOrder": 1,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 150
+      }
+    ],
+    "image": "/dishes/menu/veg-crispy-babycorn.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-manchow-soup",
+    "name": "Veg Manchow Soup",
+    "type": "veg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 70
+      },
+      {
+        "label": "Full",
+        "price": 110
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-manchow-soup.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-hot-and-sour-soup",
+    "name": "Veg Hot & Sour Soup",
+    "type": "veg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 70
+      },
+      {
+        "label": "Full",
+        "price": 110
+      }
+    ],
+    "image": "/dishes/veg-veg-hot-and-sour-soup.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-garlic-soup",
+    "name": "Veg Garlic Soup",
+    "type": "veg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 70
+      },
+      {
+        "label": "Full",
+        "price": 120
+      }
+    ],
+    "image": "/dishes/veg-veg-garlic-soup.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-noodle-soup",
+    "name": "Veg Noodle Soup",
+    "type": "veg",
+    "category": "Soups",
+    "categoryOrder": 2,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 80
+      },
+      {
+        "label": "Full",
+        "price": 120
+      }
+    ],
+    "image": "/dishes/veg-veg-noodle-soup.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-fried-rice",
+    "name": "Veg Fried Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 90
+      },
+      {
+        "label": "Full",
+        "price": 140
+      }
+    ],
+    "image": "/dishes/veg-veg-fried-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-schezwan-rice",
+    "name": "Veg Schezwan Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 100
+      },
+      {
+        "label": "Full",
+        "price": 150
+      }
+    ],
+    "image": "/dishes/veg-veg-schezwan-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-combination-rice",
+    "name": "Veg Combination Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 110
+      },
+      {
+        "label": "Full",
+        "price": 150
+      }
+    ],
+    "image": "/dishes/veg-veg-combination-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-triple-rice",
+    "name": "Veg Triple Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/veg-veg-triple-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-hongkong-rice",
+    "name": "Veg Hongkong Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/veg-veg-hongkong-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-singapore-rice",
+    "name": "Veg Singapore Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-singapore-rice.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-malaysian-rice",
+    "name": "Veg Malaysian Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/veg-veg-malaysian-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-garlic-rice",
+    "name": "Veg Garlic Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/veg-veg-garlic-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-paneer-rice",
+    "name": "Veg Paneer Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/veg-veg-paneer-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-manchurian-rice",
+    "name": "Veg Manchurian Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/veg-veg-manchurian-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-thousand-rice",
+    "name": "Veg Thousand Rice",
+    "type": "veg",
+    "category": "Rice",
+    "categoryOrder": 3,
+    "variants": [
+      {
+        "label": "Regular",
+        "price": 220
+      }
+    ],
+    "image": "/dishes/veg-veg-thousand-rice.jpg",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-fried-noodle",
+    "name": "Veg Fried Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 90
+      },
+      {
+        "label": "Full",
+        "price": 140
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-fried-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-schezwan-noodle",
+    "name": "Veg Schezwan Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 100
+      },
+      {
+        "label": "Full",
+        "price": 150
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-schezwan-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-triple-noodle",
+    "name": "Veg Triple Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-triple-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-hongkong-noodle",
+    "name": "Veg Hongkong Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-hongkong-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-malaysian-noodle",
+    "name": "Veg Malaysian Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 180
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-malaysian-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-singapore-noodle",
+    "name": "Veg Singapore Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-singapore-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-garlic-noodle",
+    "name": "Veg Garlic Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-garlic-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-paneer-noodle",
+    "name": "Veg Paneer Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 120
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-paneer-noodle.webp",
+    "isAvailable": true
+  },
+  {
+    "slug": "veg-veg-manchurian-noodle",
+    "name": "Veg Manchurian Noodle",
+    "type": "veg",
+    "category": "Noodles",
+    "categoryOrder": 4,
+    "variants": [
+      {
+        "label": "Half",
+        "price": 130
+      },
+      {
+        "label": "Full",
+        "price": 170
+      }
+    ],
+    "image": "/dishes/menu/veg-veg-manchurian-noodle.webp",
+    "isAvailable": true
+  }
+]
