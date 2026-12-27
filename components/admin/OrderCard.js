@@ -1,6 +1,6 @@
 "use client";
 import { PAYMENT_LABEL, fmtDate, pickupLabel } from "@/components/shop/status";
-import { shareBillOnWhatsApp } from "@/lib/shareBill";
+import { shareBillOnWhatsApp, hasWhatsAppNumber } from "@/lib/shareBill";
 
 const NEXT = {
   delivery: {
@@ -90,7 +90,7 @@ export default function OrderCard({ order, onStatus, onSeen, busy }) {
         )}
         {o.phone && <a href={`tel:${o.phone}`} className="btn bg-green-600 py-2 text-sm font-semibold text-white hover:bg-green-500">📞 Call customer</a>}
         <a href={`/admin/orders/${o._id}/bill`} target="_blank" rel="noreferrer" className="btn border border-white/10 py-2 text-sm text-gray-200 hover:bg-white/5">🧾 Bill</a>
-        <button onClick={() => shareBillOnWhatsApp({ imageUrl: `/api/orders/${o._id}/receipt`, billNo: o.billNo, total: o.total, phone: o.phone, name: o.user?.name })} className="btn border border-green-700/60 py-2 text-sm text-green-400 hover:bg-green-900/20">📲 Send bill</button>
+        {hasWhatsAppNumber(o.phone) && <button onClick={() => shareBillOnWhatsApp({ imageUrl: `/api/orders/${o._id}/receipt`, billNo: o.billNo, total: o.total, phone: o.phone, name: o.user?.name })} className="btn border border-green-700/60 py-2 text-sm text-green-400 hover:bg-green-900/20">📲 Send bill</button>}
         {next ? (
           <button disabled={busy} onClick={() => onStatus(o, "cancelled")} className="btn border border-red-800/60 py-2 text-sm text-red-400 hover:bg-red-900/20">Cancel</button>
         ) : (

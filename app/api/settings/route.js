@@ -29,10 +29,7 @@ export async function PUT(req) {
       seen.add(a.pincode);
     }
   }
-  // Flatten notifications to dotted keys so a partial update never resets the other switches
-  const { notifications, ...rest } = data;
-  const $set = { ...rest };
-  for (const [k, v] of Object.entries(notifications || {})) $set[`notifications.${k}`] = v;
+  const $set = { ...data };
   await connectDB();
   await Setting.findOneAndUpdate({}, { $set }, { upsert: true, new: true, setDefaultsOnInsert: true });
   return ok(await getSettings());

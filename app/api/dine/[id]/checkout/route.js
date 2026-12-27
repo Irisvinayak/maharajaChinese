@@ -5,12 +5,8 @@ import { ok, fail } from "@/lib/api";
 import { requireAdmin } from "@/lib/auth";
 import { dineCheckoutSchema, parse } from "@/lib/validators";
 import { readJson } from "@/lib/json";
-import { after } from "next/server";
-import { getSettings } from "@/lib/pricing";
-import { renderReceiptJpg, receiptFromDineBill } from "@/lib/receiptImage";
-import { sendBillImage, whatsappConfigured, billImageEnabled } from "@/lib/notify";
 
-// Admin: close the bill as paid (cash / UPI). If a phone is on the bill, the bill picture goes to WhatsApp. After this it cannot be edited.
+// Admin: close the bill as paid (cash / UPI). Staff can then send the bill as a WhatsApp draft. After this it cannot be edited.
 export async function POST(req, { params }) {
   const { session, error: authError } = await requireAdmin();
   if (authError) return authError;
@@ -30,17 +26,5 @@ export async function POST(req, { params }) {
     if (cur.status !== "open") return fail("This bill is already closed");
     return fail("Add at least one dish before checkout");
   }
-  if (bill.phone && billImageEnabled() && whatsappConfigured()) {
-    const b = bill.toObject();
-    after(async () => {
-      try {
-        if ((await getSettings()).notifications.bill_receipt === false) return;
-        const jpg = await renderReceiptJpg(receiptFromDineBill(b));
-        await sendBillImage({ phone: b.phone, jpg, name: b.customerName, billNo: b.billNo, total: b.total, refId: b._id });
-      } catch (e) {
-        console.error("dine bill picture failed:", e.message);
-      }
-    });
-  }
-  return ok({ ...bill.toObject(), whatsappQueued: Boolean(bill.phone && billImageEnabled() && whatsappConfigured()) });
+  return ok(bill.toObject());
 }

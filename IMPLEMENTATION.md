@@ -375,3 +375,14 @@ Not done (listed as later ideas): cron for expiry, "shop opens at", sticky mobil
 ## New dish photos (2026-12-27)
 - `scripts/import-new-photos.mjs "<folder>"` matches photo file names to dish names, saves each one as WebP (max width 800px) at `public/dishes/<slug>.webp`, and updates `menu.json` and the DB. 63 dishes updated from the owner's photos. Chicken Garlic Soup and Chicken Hot & Sour Soup use the Veg soup photos (the `SHARE` map in the script).
 - Kept their old photos: Chicken Lollypop Oil Fry, Chicken Lollypop Masala, Chicken 65, Chicken Packing Noodle, Veg Fried Rice.
+
+## Automatic WhatsApp removed, bill draft only (2026-12-27)
+- Deleted `lib/notify.js`, `models/Notification.js`, `app/api/whatsapp/webhook`, `app/api/notifications`, `app/api/dine/[id]/send-bill`, `docs/WHATSAPP_SETUP.md`, the notification switches (Setting model, validator, `getSettings`, the WhatsApp card in Admin > Settings) and the `WHATSAPP_*` keys in `.env.example`. Orders and dine-in checkout send nothing automatically.
+- Kept: `lib/shareBill.js`. Staff press the 📲 button, WhatsApp opens with the bill as a draft, and staff press Send. The button is hidden when the bill has no valid Indian mobile number (`hasWhatsAppNumber`), and `shareBillOnWhatsApp` stops before doing anything if it is called without one.
+- The old `notifications` collection and fields stay in the DB (harmless).
+- 2026-12-27: Forgot password / sign-up code step shows where the code went (email typed: in full; phone typed: account email partly hidden) with an "✏️ Edit" button back to step 1. The code still only goes to the email saved on the account (no redirect to a new email, to prevent account takeover). Tests: forgot 17, register 19.
+
+## Stage: ES modules everywhere
+- package.json now has "type": "module", so `npm run seed` and the scripts work on older Node versions too.
+- postcss.config.js -> postcss.config.cjs, tailwind.config.js -> tailwind.config.cjs (they use module.exports).
+- Build passes.

@@ -101,7 +101,7 @@ export default function RegisterPage() {
       )}
 
       {step === 2 && (
-        <OtpVerify email={form.email} purpose="register" onBack={() => setStep(1)} onVerified={(t) => { setToken(t); setStep(3); }} />
+        <OtpVerify email={form.email} purpose="register" onBack={() => setStep(1)} onEdit={() => setStep(1)} onVerified={(t) => { setToken(t); setStep(3); }} />
       )}
 
       {step === 3 && (

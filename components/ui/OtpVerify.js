@@ -8,7 +8,7 @@ const LEN = 6;
 
 // Step that asks for the 6-digit code sent to `email`. Calls onVerified(token).
 // Six boxes: typing jumps to the next box, Backspace goes back, pasting fills all of them.
-export default function OtpVerify({ email, display, purpose, onVerified, onBack }) {
+export default function OtpVerify({ email, display, purpose, onVerified, onBack, onEdit }) {
   const [digits, setDigits] = useState(Array(LEN).fill(""));
   const [busy, setBusy] = useState(false);
   const [wait, setWait] = useState(60);
@@ -76,7 +76,14 @@ export default function OtpVerify({ email, display, purpose, onVerified, onBack 
 
   return (
     <form onSubmit={verify} className="space-y-4">
-      <p className="text-sm text-gray-300">We sent a 6-digit code to <b className="text-white">{display || email}</b>. Check your spam folder if you do not see it.</p>
+      <div className="rounded-lg border border-white/10 bg-black/30 p-3 text-sm text-gray-300">
+        <p>We sent a 6-digit code to:</p>
+        <div className="mt-1 flex items-center justify-between gap-2">
+          <b className="break-all text-base text-white">📧 {display || email}</b>
+          {onEdit && <button type="button" onClick={onEdit} className="shrink-0 rounded border border-brand-gold/60 px-2 py-0.5 text-xs font-semibold text-brand-gold">✏️ Edit</button>}
+        </div>
+        <p className="mt-1 text-xs text-gray-500">Check your spam folder if you do not see it.</p>
+      </div>
       <div key={shake} className={`flex justify-between gap-2 ${shake ? "animate-shake" : ""}`} onPaste={(e) => { e.preventDefault(); fill(e.clipboardData.getData("text")); }}>
         {digits.map((d, i) => (
           <motion.input

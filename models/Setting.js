@@ -12,16 +12,6 @@ const SettingSchema = new mongoose.Schema({
   shopLat: { type: Number, default: null },
   shopLng: { type: Number, default: null },
   alertsEnabled: { type: Boolean, default: true },
-  // WhatsApp: which events send a message (true by default)
-  notifications: {
-    order_placed: { type: Boolean, default: true },
-    status_preparing: { type: Boolean, default: true },
-    status_out_for_delivery: { type: Boolean, default: true },
-    status_delivered: { type: Boolean, default: true },
-    status_ready_for_pickup: { type: Boolean, default: true },
-    order_cancelled: { type: Boolean, default: true },
-    bill_receipt: { type: Boolean, default: true },
-  },
 });
 
 export default mongoose.models.Setting || mongoose.model("Setting", SettingSchema);

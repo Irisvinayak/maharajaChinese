@@ -5,7 +5,6 @@ import { ok, fail } from "@/lib/api";
 import { requireUser, requireAdmin } from "@/lib/auth";
 import { orderPatchSchema, parse } from "@/lib/validators";
 import { readJson } from "@/lib/json";
-import { notifyLater, sendOrderBillLater } from "@/lib/notify";
 import { releaseOrder } from "@/lib/orderOps";
 
 // Allowed status changes. Takeaway: ready for pickup -> picked up (instead of out for delivery -> delivered).
@@ -70,8 +69,5 @@ export async function PATCH(req, { params }) {
   if (!updated) return fail("This order was just updated. Please refresh.", 409);
 
   if (data.status === "cancelled") await releaseOrder(updated);
-  const event = { preparing: "status_preparing", "out-for-delivery": "status_out_for_delivery", delivered: "status_delivered", ready: "status_ready_for_pickup", cancelled: "order_cancelled" }[data.status];
-  if (event) notifyLater(event, updated);
-  if (data.status === "delivered" || data.status === "picked-up") sendOrderBillLater(updated);
   return ok(updated);
 }

@@ -6,25 +6,13 @@ import { DELIVERY_CONFIG } from "@/lib/deliveryConfig";
 import { AnimatePresence, motion } from "motion/react";
 import { PageHeader, Toggle, field } from "@/components/admin/ui";
 
-const NOTIFY_LABELS = {
-  order_placed: "New order (customer and shop owner)",
-  status_preparing: "Order is being prepared",
-  status_out_for_delivery: "Order is out for delivery",
-  status_delivered: "Order delivered",
-  status_ready_for_pickup: "Takeaway ready for pickup",
-  order_cancelled: "Order cancelled",
-  bill_receipt: "Bill picture (80 mm) after delivery, pickup or dine-in checkout",
-};
-
 export default function SettingsPage() {
   const [s, setS] = useState(null);
   const [saving, setSaving] = useState(false);
   const [pin, setPin] = useState("");
   const [area, setArea] = useState("");
-  const [log, setLog] = useState(null);
 
   useEffect(() => {
-    api("/api/notifications").then((r) => r.success && setLog(r.data));
     api("/api/settings?full=1").then((r) => (r.success ? setS(r.data) : toast.error(r.error)));
   }, []);
   if (!s) {
@@ -49,8 +37,8 @@ export default function SettingsPage() {
 
   async function save() {
     setSaving(true);
-    const { freeDeliveryMin, deliveryFee, shopOpen, tableCount, alertsEnabled, deliveryAreas, notifications } = s;
-    const r = await api("/api/settings", { method: "PUT", body: { freeDeliveryMin, deliveryFee, shopOpen, tableCount, alertsEnabled, deliveryAreas, notifications } });
+    const { freeDeliveryMin, deliveryFee, shopOpen, tableCount, alertsEnabled, deliveryAreas } = s;
+    const r = await api("/api/settings", { method: "PUT", body: { freeDeliveryMin, deliveryFee, shopOpen, tableCount, alertsEnabled, deliveryAreas } });
     setSaving(false);
     if (r.success) {
       setS(r.data);
@@ -60,7 +48,7 @@ export default function SettingsPage() {
 
   return (
     <div className="max-w-5xl pb-24 lg:pb-0">
-      <PageHeader title="Settings" subtitle="Shop, delivery charges and notifications" />
+      <PageHeader title="Settings" subtitle="Shop, delivery charges and delivery areas" />
 
       <div className="grid gap-4 lg:grid-cols-2">
         <section className="card space-y-4 p-4">
@@ -127,34 +115,6 @@ export default function SettingsPage() {
           </ul>
         </section>
 
-        <section className="card p-4 lg:col-span-2">
-          <h2 className="mb-1 font-semibold">WhatsApp messages</h2>
-          <div className="mb-3 flex flex-wrap gap-2 text-xs">
-            <span className={`rounded-full px-2.5 py-1 ${log?.configured ? "bg-green-900/40 text-green-400" : "bg-white/5 text-gray-400"}`}>WhatsApp: {log?.configured ? "connected" : "not configured"}</span>
-          </div>
-          <div className="grid gap-x-6 sm:grid-cols-2">
-            {Object.entries(NOTIFY_LABELS).map(([k, label]) => (
-              <SwitchRow key={k} title={label} checked={s.notifications?.[k] !== false} onChange={(v) => setS((x) => ({ ...x, notifications: { ...x.notifications, [k]: v } }))} />
-            ))}
-          </div>
-          {log?.items?.length > 0 && (
-            <div className="mt-4 border-t border-white/5 pt-3">
-              <p className="mb-2 text-xs text-gray-500">Recent messages</p>
-              <div className="max-h-64 space-y-1 overflow-auto text-xs">
-                {log.items.map((n) => (
-                  <div key={n._id} className="flex flex-wrap items-center gap-x-3 gap-y-0.5 rounded-lg bg-black/30 px-3 py-1.5">
-                    <span className="text-gray-500">{new Date(n.createdAt).toLocaleString("en-IN", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" })}</span>
-                    <span className="font-semibold">#{n.billNo}</span>
-                    <span>{n.event}</span>
-                    <span className="text-gray-500">{n.audience}</span>
-                    <span className={`rounded-full px-2 ${n.status === "failed" ? "bg-red-900/40 text-red-400" : "bg-green-900/40 text-green-400"}`}>{n.status}</span>
-                    {n.error && <span className="w-full text-red-400">{n.error}</span>}
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-        </section>
       </div>
 
       {/* Save: fixed bar on phones, normal button on desktop */}

@@ -14,7 +14,6 @@ const ORDER_STATUSES = ["placed", "preparing", "out-for-delivery", "delivered", 
 import { checkCoupon, claimCouponUse, releaseCouponUse } from "@/lib/coupons";
 import { checkPincode } from "@/lib/delivery";
 import { getNextBillNo } from "@/lib/billNo";
-import { notifyLater } from "@/lib/notify";
 import { SHOP } from "@/lib/config";
 import { ADMIN_VISIBLE } from "@/lib/orderOps";
 
@@ -135,7 +134,6 @@ export async function POST(req) {
       paymentStatus: "pending",
       status: "placed",
     });
-    notifyLater("order_placed", order);
     return ok({ id: order._id.toString(), billNo: order.billNo, total: order.total }, 201);
   } catch (e) {
     console.error("Order create failed:", e);

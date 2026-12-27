@@ -32,7 +32,8 @@ function ForgotPasswordForm() {
     const r = await api("/api/auth/otp/send", { method: "POST", body: { email: id, purpose: "reset" } });
     setBusy(false);
     if (!r.success) return toast.error(r.error);
-    setSentTo(r.data.to || "the email on your account");
+    // Typed an email: show it in full (they know it). Typed a phone: show the account email partly hidden.
+    setSentTo(id.includes("@") ? id.toLowerCase() : r.data.to || "the email saved on your account");
     toast.success("If this account exists, a code was sent to its email");
     setStep(2);
   }
@@ -64,11 +65,12 @@ function ForgotPasswordForm() {
       {verifyOn && step === 1 && (
         <form onSubmit={sendCode} className="space-y-3">
           <p className="text-sm text-gray-400">Enter the email or mobile number of your account. We will send a 6-digit code to the email saved on it.</p>
+          <p className="text-xs text-gray-500">For your safety the code only goes to the email saved on your account. Changed your email? Call the shop.</p>
           <input value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email or 10-digit mobile number" autoComplete="username" required className={input} />
           <button disabled={busy} className="w-full rounded bg-brand-red py-2 font-bold text-white disabled:opacity-60">{busy ? "Sending..." : "Send OTP"}</button>
         </form>
       )}
-      {step === 2 && <OtpVerify email={email.trim()} display={sentTo} purpose="reset" onBack={() => setStep(1)} onVerified={(t) => { setToken(t); setStep(3); }} />}
+      {step === 2 && <OtpVerify email={email.trim()} display={sentTo} purpose="reset" onBack={() => setStep(1)} onEdit={() => setStep(1)} onVerified={(t) => { setToken(t); setStep(3); }} />}
       {step === 3 && (
         <form onSubmit={reset} className="space-y-3">
           <PasswordFields password={password} confirm={confirm} onPassword={setPassword} onConfirm={setConfirm} />

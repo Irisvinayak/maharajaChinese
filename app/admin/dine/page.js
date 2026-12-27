@@ -9,7 +9,7 @@ import { CATEGORIES } from "@/lib/validators";
 import { PageHeader, VegDot, Empty, ListSkeleton, field } from "@/components/admin/ui";
 import Modal from "@/components/admin/Modal";
 import { confirmPopup, promptPopup } from "@/lib/popup";
-import { shareBillOnWhatsApp } from "@/lib/shareBill";
+import { shareBillOnWhatsApp, hasWhatsAppNumber } from "@/lib/shareBill";
 
 const PAYMENTS = [
   ["cash", "💵 Cash"],
@@ -162,7 +162,7 @@ export default function DineBillingPage() {
     const r = await api(`/api/dine/${bill._id}/checkout`, { method: "POST", body: { paymentMethod: payment } });
     setBusy(false);
     if (!r.success) return toast.error(r.error);
-    toast.success(`Bill #${r.data.billNo} paid${r.data.whatsappQueued ? " · bill picture going to WhatsApp" : ""}`);
+    toast.success(`Bill #${r.data.billNo} paid`);
     router.push(`/admin/dine/${r.data._id}/bill?print=1`);
   }
 
@@ -185,7 +185,7 @@ export default function DineBillingPage() {
     loadBills();
   }
 
-  // Send from staff's own WhatsApp (works now). If WhatsApp Business is connected later, checkout also sends it automatically.
+  // Opens WhatsApp with the bill as a draft; staff press Send.
   function sendBillWa(b) {
     shareBillOnWhatsApp({ imageUrl: `/api/dine/${b._id}/receipt`, billNo: b.billNo, total: b.total, phone: b.phone, name: b.customerName });
   }
@@ -461,7 +461,7 @@ export default function DineBillingPage() {
                 <span className="ml-auto flex gap-3">
                   <Link href={`/admin/dine/${b._id}/bill`} className="text-brand-gold">🧾 Bill</Link>
                   <a href={`/api/dine/${b._id}/receipt?download=1`} className="text-brand-gold">📷 JPG</a>
-                  {b.status === "paid" && <button onClick={() => sendBillWa(b)} className="text-green-400">📲 WhatsApp</button>}
+                  {b.status === "paid" && hasWhatsAppNumber(b.phone) && <button onClick={() => sendBillWa(b)} className="text-green-400">📲 WhatsApp</button>}
                 </span>
               </li>
             ))}
