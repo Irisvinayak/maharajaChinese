@@ -53,7 +53,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-chilly-dry.webp",
+    "image": "/dishes/nonveg-chicken-chilly-dry.webp",
     "isAvailable": true
   },
   {
@@ -72,7 +72,7 @@
         "price": 220
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-chilly-gravy.webp",
+    "image": "/dishes/nonveg-chicken-chilly-gravy.webp",
     "isAvailable": true
   },
   {
@@ -102,7 +102,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-garlic.webp",
+    "image": "/dishes/nonveg-chicken-garlic.webp",
     "isAvailable": true
   },
   {
@@ -117,7 +117,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-hongkong.webp",
+    "image": "/dishes/nonveg-chicken-hongkong.webp",
     "isAvailable": true
   },
   {
@@ -132,7 +132,7 @@
         "price": 220
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-crispy.webp",
+    "image": "/dishes/nonveg-chicken-crispy.webp",
     "isAvailable": true
   },
   {
@@ -147,7 +147,7 @@
         "price": 150
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-chinese-bhel.webp",
+    "image": "/dishes/nonveg-chicken-chinese-bhel.webp",
     "isAvailable": true
   },
   {
@@ -166,7 +166,7 @@
         "price": 120
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-manchow-soup.webp",
+    "image": "/dishes/nonveg-chicken-manchow-soup.webp",
     "isAvailable": true
   },
   {
@@ -242,7 +242,7 @@
         "price": 150
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-fried-rice.webp",
+    "image": "/dishes/nonveg-chicken-fried-rice.webp",
     "isAvailable": true
   },
   {
@@ -280,7 +280,7 @@
         "price": 160
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-combination-rice.webp",
+    "image": "/dishes/nonveg-chicken-combination-rice.webp",
     "isAvailable": true
   },
   {
@@ -299,7 +299,7 @@
         "price": 200
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-triple-rice.webp",
+    "image": "/dishes/nonveg-chicken-triple-rice.webp",
     "isAvailable": true
   },
   {
@@ -318,7 +318,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-hong-kong-rice.webp",
+    "image": "/dishes/nonveg-chicken-hong-kong-rice.webp",
     "isAvailable": true
   },
   {
@@ -337,7 +337,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-singapore-rice.webp",
+    "image": "/dishes/nonveg-chicken-singapore-rice.webp",
     "isAvailable": true
   },
   {
@@ -356,7 +356,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-malaysian-rice.webp",
+    "image": "/dishes/nonveg-chicken-malaysian-rice.webp",
     "isAvailable": true
   },
   {
@@ -375,7 +375,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-garlic-rice.webp",
+    "image": "/dishes/nonveg-chicken-garlic-rice.webp",
     "isAvailable": true
   },
   {
@@ -394,7 +394,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-manchurian-rice.webp",
+    "image": "/dishes/nonveg-chicken-manchurian-rice.webp",
     "isAvailable": true
   },
   {
@@ -409,7 +409,7 @@
         "price": 270
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-thousand-rice.webp",
+    "image": "/dishes/nonveg-chicken-thousand-rice.webp",
     "isAvailable": true
   },
   {
@@ -424,7 +424,7 @@
         "price": 270
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-packing-rice.webp",
+    "image": "/dishes/nonveg-chicken-packing-rice.webp",
     "isAvailable": true
   },
   {
@@ -439,7 +439,7 @@
         "price": 260
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-lollipop-rice.webp",
+    "image": "/dishes/nonveg-chicken-lollipop-rice.webp",
     "isAvailable": true
   },
   {
@@ -458,7 +458,7 @@
         "price": 150
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-fried-noodle.webp",
+    "image": "/dishes/nonveg-chicken-fried-noodle.webp",
     "isAvailable": true
   },
   {
@@ -477,7 +477,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-schezwan-noodle.webp",
+    "image": "/dishes/nonveg-chicken-schezwan-noodle.webp",
     "isAvailable": true
   },
   {
@@ -496,7 +496,7 @@
         "price": 200
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-triple-noodle.webp",
+    "image": "/dishes/nonveg-chicken-triple-noodle.webp",
     "isAvailable": true
   },
   {
@@ -515,7 +515,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-hong-kong-noodle.webp",
+    "image": "/dishes/nonveg-chicken-hong-kong-noodle.webp",
     "isAvailable": true
   },
   {
@@ -553,7 +553,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-malaysian-noodle.webp",
+    "image": "/dishes/nonveg-chicken-malaysian-noodle.webp",
     "isAvailable": true
   },
   {
@@ -572,7 +572,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-garlic-noodle.webp",
+    "image": "/dishes/nonveg-chicken-garlic-noodle.webp",
     "isAvailable": true
   },
   {
@@ -591,7 +591,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/nonveg-chicken-manchurian-noodle.webp",
+    "image": "/dishes/nonveg-chicken-manchurian-noodle.webp",
     "isAvailable": true
   },
   {
@@ -640,7 +640,7 @@
         "price": 130
       }
     ],
-    "image": "/dishes/menu/veg-manchurian-dry.webp",
+    "image": "/dishes/veg-manchurian-dry.webp",
     "isAvailable": true
   },
   {
@@ -659,7 +659,7 @@
         "price": 140
       }
     ],
-    "image": "/dishes/menu/veg-manchurian-gravy.webp",
+    "image": "/dishes/veg-manchurian-gravy.webp",
     "isAvailable": true
   },
   {
@@ -678,7 +678,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/veg-paneer-chilly-dry.webp",
+    "image": "/dishes/veg-paneer-chilly-dry.webp",
     "isAvailable": true
   },
   {
@@ -697,7 +697,7 @@
         "price": 190
       }
     ],
-    "image": "/dishes/menu/veg-paneer-chilli-gravy.webp",
+    "image": "/dishes/veg-paneer-chilli-gravy.webp",
     "isAvailable": true
   },
   {
@@ -712,7 +712,7 @@
         "price": 200
       }
     ],
-    "image": "/dishes/menu/veg-paneer-crispy.webp",
+    "image": "/dishes/veg-paneer-crispy.webp",
     "isAvailable": true
   },
   {
@@ -727,7 +727,7 @@
         "price": 120
       }
     ],
-    "image": "/dishes/menu/veg-hot-chinese-bhel.webp",
+    "image": "/dishes/veg-hot-chinese-bhel.webp",
     "isAvailable": true
   },
   {
@@ -742,7 +742,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/veg-veg-crispy.webp",
+    "image": "/dishes/veg-veg-crispy.webp",
     "isAvailable": true
   },
   {
@@ -757,7 +757,7 @@
         "price": 140
       }
     ],
-    "image": "/dishes/menu/veg-chilli-potato.webp",
+    "image": "/dishes/veg-chilli-potato.webp",
     "isAvailable": true
   },
   {
@@ -772,7 +772,7 @@
         "price": 150
       }
     ],
-    "image": "/dishes/menu/veg-crispy-babycorn.webp",
+    "image": "/dishes/veg-crispy-babycorn.webp",
     "isAvailable": true
   },
   {
@@ -791,7 +791,7 @@
         "price": 110
       }
     ],
-    "image": "/dishes/menu/veg-veg-manchow-soup.webp",
+    "image": "/dishes/veg-veg-manchow-soup.webp",
     "isAvailable": true
   },
   {
@@ -962,7 +962,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/veg-veg-singapore-rice.webp",
+    "image": "/dishes/veg-veg-singapore-rice.webp",
     "isAvailable": true
   },
   {
@@ -1072,7 +1072,7 @@
         "price": 140
       }
     ],
-    "image": "/dishes/menu/veg-veg-fried-noodle.webp",
+    "image": "/dishes/veg-veg-fried-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1091,7 +1091,7 @@
         "price": 150
       }
     ],
-    "image": "/dishes/menu/veg-veg-schezwan-noodle.webp",
+    "image": "/dishes/veg-veg-schezwan-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1110,7 +1110,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/veg-veg-triple-noodle.webp",
+    "image": "/dishes/veg-veg-triple-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1129,7 +1129,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/veg-veg-hongkong-noodle.webp",
+    "image": "/dishes/veg-veg-hongkong-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1148,7 +1148,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/menu/veg-veg-malaysian-noodle.webp",
+    "image": "/dishes/veg-veg-malaysian-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1167,7 +1167,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/veg-veg-singapore-noodle.webp",
+    "image": "/dishes/veg-veg-singapore-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1186,7 +1186,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/veg-veg-garlic-noodle.webp",
+    "image": "/dishes/veg-veg-garlic-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1205,7 +1205,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/veg-veg-paneer-noodle.webp",
+    "image": "/dishes/veg-veg-paneer-noodle.webp",
     "isAvailable": true
   },
   {
@@ -1224,7 +1224,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/menu/veg-veg-manchurian-noodle.webp",
+    "image": "/dishes/veg-veg-manchurian-noodle.webp",
     "isAvailable": true
   }
 ]

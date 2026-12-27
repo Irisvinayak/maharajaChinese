@@ -371,3 +371,7 @@ Not done (listed as later ideas): cron for expiry, "shop opens at", sticky mobil
 ## Delivery config file (2026-12-27)
 - `lib/deliveryConfig.js` (`DELIVERY_CONFIG`) is the one place for the default `freeDeliveryMin` (250) and `deliveryFee` (30). `lib/config.js`, `models/Setting.js` and `scripts/seed.mjs` read from it. The values saved in Admin > Settings (DB) still win.
 - Admin > Settings now has its own "Delivery charges" block: both fields, a preview of what customers will see, and a "Reset to default" button that uses `DELIVERY_CONFIG`.
+
+## New dish photos (2026-12-27)
+- `scripts/import-new-photos.mjs "<folder>"` matches photo file names to dish names, saves each one as WebP (max width 800px) at `public/dishes/<slug>.webp`, and updates `menu.json` and the DB. 63 dishes updated from the owner's photos. Chicken Garlic Soup and Chicken Hot & Sour Soup use the Veg soup photos (the `SHARE` map in the script).
+- Kept their old photos: Chicken Lollypop Oil Fry, Chicken Lollypop Masala, Chicken 65, Chicken Packing Noodle, Veg Fried Rice.

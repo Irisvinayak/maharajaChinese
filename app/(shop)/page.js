@@ -10,9 +10,9 @@ import Reveal from "@/components/ui/Reveal";
 export const revalidate = 60;
 
 const CATEGORY_LOOK = {
-  Starters: { img: "/dishes/menu/nonveg-chicken-crispy.webp", emoji: "🍗" },
-  Soups: { img: "/dishes/menu/nonveg-chicken-manchow-soup.webp", emoji: "🍲" },
-  Rice: { img: "/dishes/menu/veg-veg-singapore-rice.webp", emoji: "🍚" },
+  Starters: { img: "/dishes/nonveg-chicken-crispy.webp", emoji: "🍗" },
+  Soups: { img: "/dishes/nonveg-chicken-manchow-soup.webp", emoji: "🍲" },
+  Rice: { img: "/dishes/veg-veg-singapore-rice.webp", emoji: "🍚" },
   Noodles: { img: "/dishes/noodle.webp", emoji: "🍜" },
 };
 

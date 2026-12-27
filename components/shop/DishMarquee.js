@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-// The shop's own dish photos (public/dishes/menu)
+// The shop's own dish photos (public/dishes/<slug>.webp)
 const PHOTOS = [
   "nonveg-chicken-crispy",
   "veg-veg-singapore-rice",
@@ -12,7 +12,7 @@ const PHOTOS = [
   "nonveg-chicken-garlic",
   "veg-crispy-babycorn",
   "nonveg-chicken-triple-rice",
-].map((slug) => `/dishes/menu/${slug}.webp`);
+].map((slug) => `/dishes/${slug}.webp`);
 
 // Endless strip of food photos (pure CSS; pauses while hovered; stops with "reduce motion").
 export default function DishMarquee() {
