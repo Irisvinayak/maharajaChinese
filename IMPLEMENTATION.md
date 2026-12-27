@@ -356,3 +356,18 @@ Not done (listed as later ideas): cron for expiry, "shop opens at", sticky mobil
 - New `scripts/test-admin-e2e.mjs` (78 checks): every admin page loads for admin and is blocked for customers / logged out; customer blocked from admin APIs; shop open/closed switch stops orders; settings validation (table count, negative fee, duplicate pincode); inventory add / edit price (customer price follows) / switch off / stock / delete (old orders keep the dish name); coupons (create, duplicate, >100%, 10% applied); live orders show customer phone; status flow and wrong jumps refused (takeaway and delivery); picked-up marks pay-at-shop paid; cancel restores stock, double cancel refused; bill JPG + bill page; reports today / last 7 days / reversed dates; CSV with today's order, blocked for customers; customers list with birthdate.
 - Fixed (minor): new-customer popup was remembered as shown before it actually opened; now saved in `didOpen`.
 - Ran on the code after "Razorpay removed": admin-e2e 78, customer-e2e 64, register 19, orders 62, review-fixes 23, stock 36, dine 43 = 325 checks pass. `.next-test/` deleted again after testing.
+
+## Forgot password (2026-12-27)
+- Login: after a failed login an orange box "Wrong password? ... 🔑 Reset my password" appears; the link pre-fills what was typed (`/forgot-password?id=`). A plain "Forgot password?" link is always shown.
+- New `.env` switch `PASSWORD_RESET_EMAIL` (true/false), separate from `EMAIL_VERIFICATION`; reset is on if either is true (`passwordResetOn` in lib/authConfig.js). `/api/auth/config` returns `passwordReset`.
+- Reset by email OR phone: otp send / verify / reset resolve the account (`resetEmailFor`) and the code always goes to the email saved on the account; the page shows it masked (vi*****@gmail.com). Unknown accounts get the same calm reply and nothing is sent. Code 10 min, limited tries, single-use token (unchanged).
+- When reset is off: the page shows "📞 Call shop" and "💬 WhatsApp" buttons.
+- Added empty SMTP_* / MAIL_FROM lines to `.env`. Test: `scripts/test-forgot-password.mjs` (17 checks; server with PASSWORD_RESET_EMAIL=true, no SMTP, NEXTAUTH_SECRET=testsecretxyz). Register 19 and customer e2e 64 still pass.
+
+## Images optimized (2026-12-27)
+- `scripts/optimize-images.mjs` converted every dish photo to WebP (max width 800px, quality 72) and updated the paths in `menu.json`, the code and the DB, including the image paths saved on past orders. `public/dishes` went from 37.8 MB to 2.7 MB. The logo went from 203 KB to 19 KB.
+- Any new photo added to `public/dishes`: run the script again. Images uploaded through the admin panel go to Cloudinary, which shrinks them itself.
+
+## Delivery config file (2026-12-27)
+- `lib/deliveryConfig.js` (`DELIVERY_CONFIG`) is the one place for the default `freeDeliveryMin` (250) and `deliveryFee` (30). `lib/config.js`, `models/Setting.js` and `scripts/seed.mjs` read from it. The values saved in Admin > Settings (DB) still win.
+- Admin > Settings now has its own "Delivery charges" block: both fields, a preview of what customers will see, and a "Reset to default" button that uses `DELIVERY_CONFIG`.

@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import toast from "react-hot-toast";
 import { api } from "@/lib/fetcher";
+import { DELIVERY_CONFIG } from "@/lib/deliveryConfig";
 import { AnimatePresence, motion } from "motion/react";
 import { PageHeader, Toggle, field } from "@/components/admin/ui";
 
@@ -59,22 +60,42 @@ export default function SettingsPage() {
 
   return (
     <div className="max-w-5xl pb-24 lg:pb-0">
-      <PageHeader title="Settings" subtitle="Shop timings, delivery and notifications" />
+      <PageHeader title="Settings" subtitle="Shop, delivery charges and notifications" />
 
       <div className="grid gap-4 lg:grid-cols-2">
         <section className="card space-y-4 p-4">
           <h2 className="font-semibold">Shop</h2>
           <SwitchRow title="Shop is open" hint="When off, customers cannot place orders" checked={s.shopOpen} onChange={(v) => set("shopOpen", v)} accent={s.shopOpen ? "text-green-400" : "text-red-400"} />
           <SwitchRow title="Order alert sound" hint="Sound on the live orders page" checked={s.alertsEnabled} onChange={(v) => set("alertsEnabled", v)} />
+          <div className="space-y-3 border-t border-white/5 pt-4">
+            <div className="flex items-center justify-between">
+              <h3 className="text-sm font-semibold">🚚 Delivery charges</h3>
+              <button
+                type="button"
+                onClick={() => setS((x) => ({ ...x, ...DELIVERY_CONFIG }))}
+                className="text-xs text-gray-400 underline hover:text-brand-gold"
+              >
+                Reset to default (₹{DELIVERY_CONFIG.deliveryFee} below ₹{DELIVERY_CONFIG.freeDeliveryMin})
+              </button>
+            </div>
+            <div className="grid grid-cols-2 gap-3">
+              <label className="text-xs text-gray-500">
+                <span className="mb-1 block">Free delivery from ₹ (minimum order)</span>
+                <input type="number" min="0" inputMode="numeric" value={s.freeDeliveryMin} onChange={(e) => set("freeDeliveryMin", e.target.value)} className={field} />
+              </label>
+              <label className="text-xs text-gray-500">
+                <span className="mb-1 block">Delivery charge ₹ (below minimum)</span>
+                <input type="number" min="0" inputMode="numeric" value={s.deliveryFee} onChange={(e) => set("deliveryFee", e.target.value)} className={field} />
+              </label>
+            </div>
+            <p className="rounded-lg bg-white/5 px-3 py-2 text-xs text-gray-300">
+              {Number(s.deliveryFee) > 0
+                ? `Customers see: ₹${Number(s.deliveryFee) || 0} delivery charge on orders below ₹${Number(s.freeDeliveryMin) || 0}. FREE delivery from ₹${Number(s.freeDeliveryMin) || 0}.`
+                : "Customers see: FREE delivery on every order."}{" "}
+              Takeaway never pays a delivery charge. Click Save to apply.
+            </p>
+          </div>
           <div className="grid grid-cols-2 gap-3 border-t border-white/5 pt-4">
-            <label className="text-xs text-gray-500">
-              <span className="mb-1 block">Free delivery from ₹</span>
-              <input type="number" min="0" inputMode="numeric" value={s.freeDeliveryMin} onChange={(e) => set("freeDeliveryMin", e.target.value)} className={field} />
-            </label>
-            <label className="text-xs text-gray-500">
-              <span className="mb-1 block">Delivery fee ₹</span>
-              <input type="number" min="0" inputMode="numeric" value={s.deliveryFee} onChange={(e) => set("deliveryFee", e.target.value)} className={field} />
-            </label>
             <label className="col-span-2 text-xs text-gray-500">
               <span className="mb-1 block">Dine-in tables (shown on Dine-in Billing)</span>
               <input type="number" min="1" max="100" inputMode="numeric" value={s.tableCount ?? 10} onChange={(e) => set("tableCount", e.target.value)} className={field} />

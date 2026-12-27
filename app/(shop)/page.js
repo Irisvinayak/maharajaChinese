@@ -13,7 +13,7 @@ const CATEGORY_LOOK = {
   Starters: { img: "/dishes/menu/nonveg-chicken-crispy.webp", emoji: "🍗" },
   Soups: { img: "/dishes/menu/nonveg-chicken-manchow-soup.webp", emoji: "🍲" },
   Rice: { img: "/dishes/menu/veg-veg-singapore-rice.webp", emoji: "🍚" },
-  Noodles: { img: "/dishes/noodle.jpeg", emoji: "🍜" },
+  Noodles: { img: "/dishes/noodle.webp", emoji: "🍜" },
 };
 
 export default async function Home() {
@@ -31,7 +31,7 @@ export default async function Home() {
         {CATEGORIES.map((c, i) => (
           <Reveal key={c} i={i}>
             <Link href={`/menu?category=${encodeURIComponent(c)}`} className="group relative block h-36 overflow-hidden rounded-2xl border border-brand-gold/30 shadow-card transition duration-300 hover:-translate-y-1 hover:border-brand-gold hover:shadow-gold">
-              <Image src={CATEGORY_LOOK[c]?.img || "/dishes/rice.jpeg"} alt="" fill sizes="(max-width: 640px) 50vw, 25vw" className="object-cover transition duration-500 group-hover:scale-110" />
+              <Image src={CATEGORY_LOOK[c]?.img || "/dishes/rice.webp"} alt="" fill sizes="(max-width: 640px) 50vw, 25vw" className="object-cover transition duration-500 group-hover:scale-110" />
               <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
               <span className="absolute bottom-3 left-3 text-lg font-bold">
                 {CATEGORY_LOOK[c]?.emoji} {c}

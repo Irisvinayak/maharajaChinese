@@ -26,7 +26,7 @@ export default function AnimatedBackground({ variant = "shop" }) {
 
       {/* dim, blurred noodle photo for texture */}
       {variant === "shop" && (
-        <div className="absolute inset-0 scale-110 bg-[url('/dishes/noodle.jpeg')] bg-cover bg-center opacity-[0.10] blur-[6px]" />
+        <div className="absolute inset-0 scale-110 bg-[url('/dishes/noodle.webp')] bg-cover bg-center opacity-[0.10] blur-[6px]" />
       )}
 
       {/* drifting glows */}

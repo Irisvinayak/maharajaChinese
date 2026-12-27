@@ -1,8 +1,9 @@
 import mongoose from "mongoose";
+import { DELIVERY_CONFIG } from "../lib/deliveryConfig.js";
 
 const SettingSchema = new mongoose.Schema({
-  freeDeliveryMin: { type: Number, default: 250 },
-  deliveryFee: { type: Number, default: 30 },
+  freeDeliveryMin: { type: Number, default: DELIVERY_CONFIG.freeDeliveryMin },
+  deliveryFee: { type: Number, default: DELIVERY_CONFIG.deliveryFee },
   shopOpen: { type: Boolean, default: true },
   tableCount: { type: Number, default: 10 }, // dine-in tables shown on the billing screen
   phones: { type: [String], default: [] },

@@ -15,7 +15,7 @@
         "price": 220
       }
     ],
-    "image": "/dishes/nonveg-chicken-lollypop-oil-fry.jpg",
+    "image": "/dishes/nonveg-chicken-lollypop-oil-fry.webp",
     "isAvailable": true
   },
   {
@@ -34,7 +34,7 @@
         "price": 240
       }
     ],
-    "image": "/dishes/nonveg-chicken-lollypop-masala.jpg",
+    "image": "/dishes/nonveg-chicken-lollypop-masala.webp",
     "isAvailable": true
   },
   {
@@ -87,7 +87,7 @@
         "price": 200
       }
     ],
-    "image": "/dishes/nonveg-chicken-65.jpg",
+    "image": "/dishes/nonveg-chicken-65.webp",
     "isAvailable": true
   },
   {
@@ -185,7 +185,7 @@
         "price": 120
       }
     ],
-    "image": "/dishes/nonveg-chicken-hot-and-sour-soup.jpg",
+    "image": "/dishes/nonveg-chicken-hot-and-sour-soup.webp",
     "isAvailable": true
   },
   {
@@ -204,7 +204,7 @@
         "price": 130
       }
     ],
-    "image": "/dishes/nonveg-chicken-noodles-soup.jpg",
+    "image": "/dishes/nonveg-chicken-noodles-soup.webp",
     "isAvailable": true
   },
   {
@@ -223,7 +223,7 @@
         "price": 120
       }
     ],
-    "image": "/dishes/nonveg-chicken-garlic-soup.jpg",
+    "image": "/dishes/nonveg-chicken-garlic-soup.webp",
     "isAvailable": true
   },
   {
@@ -261,7 +261,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/nonveg-chicken-schezwan-rice.jpg",
+    "image": "/dishes/nonveg-chicken-schezwan-rice.webp",
     "isAvailable": true
   },
   {
@@ -534,7 +534,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/nonveg-chicken-singapore-noodle.jpg",
+    "image": "/dishes/nonveg-chicken-singapore-noodle.webp",
     "isAvailable": true
   },
   {
@@ -606,7 +606,7 @@
         "price": 270
       }
     ],
-    "image": "/dishes/nonveg-chicken-packing-noodle.jpg",
+    "image": "/dishes/nonveg-chicken-packing-noodle.webp",
     "isAvailable": true
   },
   {
@@ -621,7 +621,7 @@
         "price": 260
       }
     ],
-    "image": "/dishes/nonveg-chicken-lollipop-noodle.jpg",
+    "image": "/dishes/nonveg-chicken-lollipop-noodle.webp",
     "isAvailable": true
   },
   {
@@ -810,7 +810,7 @@
         "price": 110
       }
     ],
-    "image": "/dishes/veg-veg-hot-and-sour-soup.jpg",
+    "image": "/dishes/veg-veg-hot-and-sour-soup.webp",
     "isAvailable": true
   },
   {
@@ -829,7 +829,7 @@
         "price": 120
       }
     ],
-    "image": "/dishes/veg-veg-garlic-soup.jpg",
+    "image": "/dishes/veg-veg-garlic-soup.webp",
     "isAvailable": true
   },
   {
@@ -848,7 +848,7 @@
         "price": 120
       }
     ],
-    "image": "/dishes/veg-veg-noodle-soup.jpg",
+    "image": "/dishes/veg-veg-noodle-soup.webp",
     "isAvailable": true
   },
   {
@@ -867,7 +867,7 @@
         "price": 140
       }
     ],
-    "image": "/dishes/veg-veg-fried-rice.jpg",
+    "image": "/dishes/veg-veg-fried-rice.webp",
     "isAvailable": true
   },
   {
@@ -886,7 +886,7 @@
         "price": 150
       }
     ],
-    "image": "/dishes/veg-veg-schezwan-rice.jpg",
+    "image": "/dishes/veg-veg-schezwan-rice.webp",
     "isAvailable": true
   },
   {
@@ -905,7 +905,7 @@
         "price": 150
       }
     ],
-    "image": "/dishes/veg-veg-combination-rice.jpg",
+    "image": "/dishes/veg-veg-combination-rice.webp",
     "isAvailable": true
   },
   {
@@ -924,7 +924,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/veg-veg-triple-rice.jpg",
+    "image": "/dishes/veg-veg-triple-rice.webp",
     "isAvailable": true
   },
   {
@@ -943,7 +943,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/veg-veg-hongkong-rice.jpg",
+    "image": "/dishes/veg-veg-hongkong-rice.webp",
     "isAvailable": true
   },
   {
@@ -981,7 +981,7 @@
         "price": 180
       }
     ],
-    "image": "/dishes/veg-veg-malaysian-rice.jpg",
+    "image": "/dishes/veg-veg-malaysian-rice.webp",
     "isAvailable": true
   },
   {
@@ -1000,7 +1000,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/veg-veg-garlic-rice.jpg",
+    "image": "/dishes/veg-veg-garlic-rice.webp",
     "isAvailable": true
   },
   {
@@ -1019,7 +1019,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/veg-veg-paneer-rice.jpg",
+    "image": "/dishes/veg-veg-paneer-rice.webp",
     "isAvailable": true
   },
   {
@@ -1038,7 +1038,7 @@
         "price": 170
       }
     ],
-    "image": "/dishes/veg-veg-manchurian-rice.jpg",
+    "image": "/dishes/veg-veg-manchurian-rice.webp",
     "isAvailable": true
   },
   {
@@ -1053,7 +1053,7 @@
         "price": 220
       }
     ],
-    "image": "/dishes/veg-veg-thousand-rice.jpg",
+    "image": "/dishes/veg-veg-thousand-rice.webp",
     "isAvailable": true
   },
   {

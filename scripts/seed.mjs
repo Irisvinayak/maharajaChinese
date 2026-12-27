@@ -6,6 +6,7 @@ import MenuItem from "../models/MenuItem.js";
 import Coupon from "../models/Coupon.js";
 import Setting from "../models/Setting.js";
 import User from "../models/User.js";
+import { DELIVERY_CONFIG } from "../lib/deliveryConfig.js";
 import Ingredient from "../models/Ingredient.js";
 import { STARTER_ITEMS } from "../lib/stock.js";
 
@@ -25,8 +26,7 @@ console.log("Menu items:", await MenuItem.countDocuments());
 // Settings (single doc). Sample pincodes: replace in admin Settings.
 if (!(await Setting.findOne())) {
   await Setting.create({
-    freeDeliveryMin: 250,
-    deliveryFee: 30,
+    ...DELIVERY_CONFIG,
     shopOpen: true,
     phones: ["8828032630", "9137986564"],
     address: "Shop No. 1 & 2, Plot No. 7, Mapale 7, Sector-5A, Karanjade, Panvel",

@@ -1,6 +1,6 @@
 import { ok } from "@/lib/api";
-import { emailVerificationOn } from "@/lib/authConfig";
+import { emailVerificationOn, passwordResetOn } from "@/lib/authConfig";
 
 export async function GET() {
-  return ok({ emailVerification: emailVerificationOn() });
+  return ok({ emailVerification: emailVerificationOn(), passwordReset: passwordResetOn() });
 }

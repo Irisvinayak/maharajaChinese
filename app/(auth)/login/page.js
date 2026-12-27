@@ -1,10 +1,9 @@
 "use client";
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useState } from "react";
 import Link from "next/link";
 import { signIn } from "next-auth/react";
 import { useRouter, useSearchParams } from "next/navigation";
 import toast from "react-hot-toast";
-import { api } from "@/lib/fetcher";
 
 const input = "w-full rounded border border-neutral-700 bg-neutral-800 px-3 py-2 text-white outline-none focus:border-brand-gold";
 
@@ -12,10 +11,8 @@ function LoginForm() {
   const router = useRouter();
   const params = useSearchParams();
   const [loading, setLoading] = useState(false);
-  const [verifyOn, setVerifyOn] = useState(false);
-  useEffect(() => {
-    api("/api/auth/config").then((r) => setVerifyOn(Boolean(r.success && r.data.emailVerification)));
-  }, []);
+  const [failed, setFailed] = useState(""); // what was typed when login failed (to prefill the reset page)
+  const [wrongCount, setWrongCount] = useState(0);
 
   async function onSubmit(e) {
     e.preventDefault();
@@ -27,7 +24,11 @@ function LoginForm() {
       redirect: false,
     });
     setLoading(false);
-    if (res?.error) return toast.error(res.error.startsWith("Too many") ? res.error : "Invalid email/phone or password");
+    if (res?.error) {
+      setFailed(String(f.get("identifier") || "").trim());
+      setWrongCount((n) => n + 1);
+      return toast.error(res.error.startsWith("Too many") ? res.error : "Invalid email/phone or password");
+    }
     const cb = params.get("callbackUrl");
     router.push(cb && cb.startsWith("/") ? cb : "/");
     router.refresh();
@@ -41,7 +42,13 @@ function LoginForm() {
       <button disabled={loading} className="w-full rounded bg-brand-red py-2 font-bold text-white disabled:opacity-60">
         {loading ? "Signing in..." : "Login"}
       </button>
-      {verifyOn && <p className="text-center text-sm"><Link href="/forgot-password" className="text-gray-400 hover:text-brand-gold">Forgot password?</Link></p>}
+      {wrongCount > 0 && (
+        <div role="alert" className="rounded-lg border border-brand-orange/40 bg-brand-orange/10 p-3 text-sm">
+          <p className="text-gray-200">{wrongCount > 1 ? "Still not working?" : "Wrong password?"} You can set a new one.</p>
+          <Link href={`/forgot-password${failed ? `?id=${encodeURIComponent(failed)}` : ""}`} className="mt-2 block rounded bg-brand-gold py-2 text-center font-bold text-black">🔑 Reset my password</Link>
+        </div>
+      )}
+      <p className="text-center text-sm"><Link href={`/forgot-password${failed ? `?id=${encodeURIComponent(failed)}` : ""}`} className="text-gray-400 hover:text-brand-gold">Forgot password?</Link></p>
       <p className="text-center text-sm text-gray-400">
         New here? <Link href="/register" className="text-brand-gold">Create an account</Link>
       </p>

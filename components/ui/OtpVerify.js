@@ -8,7 +8,7 @@ const LEN = 6;
 
 // Step that asks for the 6-digit code sent to `email`. Calls onVerified(token).
 // Six boxes: typing jumps to the next box, Backspace goes back, pasting fills all of them.
-export default function OtpVerify({ email, purpose, onVerified, onBack }) {
+export default function OtpVerify({ email, display, purpose, onVerified, onBack }) {
   const [digits, setDigits] = useState(Array(LEN).fill(""));
   const [busy, setBusy] = useState(false);
   const [wait, setWait] = useState(60);
@@ -76,7 +76,7 @@ export default function OtpVerify({ email, purpose, onVerified, onBack }) {
 
   return (
     <form onSubmit={verify} className="space-y-4">
-      <p className="text-sm text-gray-300">We sent a 6-digit code to <b className="text-white">{email}</b>. Check your spam folder if you do not see it.</p>
+      <p className="text-sm text-gray-300">We sent a 6-digit code to <b className="text-white">{display || email}</b>. Check your spam folder if you do not see it.</p>
       <div key={shake} className={`flex justify-between gap-2 ${shake ? "animate-shake" : ""}`} onPaste={(e) => { e.preventDefault(); fill(e.clipboardData.getData("text")); }}>
         {digits.map((d, i) => (
           <motion.input
@@ -97,7 +97,7 @@ export default function OtpVerify({ email, purpose, onVerified, onBack }) {
       </div>
       <button disabled={busy || code.length !== LEN} className="btn-primary w-full py-2.5">{busy ? "Checking..." : "Verify"}</button>
       <div className="flex justify-between text-sm">
-        <button type="button" onClick={onBack} className="text-gray-400">← Change email</button>
+        <button type="button" onClick={onBack} className="text-gray-400">← Back</button>
         <button type="button" disabled={wait > 0} onClick={resend} className="text-brand-gold disabled:text-gray-500">{wait > 0 ? `Resend in ${wait}s` : "Resend code"}</button>
       </div>
     </form>
