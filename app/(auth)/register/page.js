@@ -10,9 +10,11 @@ import { EMAIL_RE } from "@/lib/validators";
 import PasswordFields, { passwordOk } from "@/components/ui/PasswordFields";
 
 // Date of birth limits: age 5 to 110
-const ymd = (d) => d.toISOString().slice(0, 10);
+// Local date as "YYYY-MM-DD" (not UTC, so it is the right day in India)
+const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const yearsAgo = (n) => { const d = new Date(); d.setFullYear(d.getFullYear() - n); return ymd(d); };
-const maxBirth = yearsAgo(5);
+const today = ymd(new Date()); // the calendar opens on today; customer picks their real birthday
+const maxBirth = yearsAgo(5); // must be at least 5 years old
 const minBirth = yearsAgo(110);
 
 const input = "w-full rounded border border-neutral-700 bg-neutral-800 px-3 py-2 text-white outline-none focus:border-brand-gold";
@@ -20,7 +22,7 @@ const input = "w-full rounded border border-neutral-700 bg-neutral-800 px-3 py-2
 export default function RegisterPage() {
   const router = useRouter();
   const [step, setStep] = useState(1); // 1 details, 2 OTP, 3 password
-  const [form, setForm] = useState({ name: "", phone: "", email: "", birthDate: "" });
+  const [form, setForm] = useState({ name: "", phone: "", email: "", birthDate: today });
   const [token, setToken] = useState("");
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
@@ -36,7 +38,7 @@ export default function RegisterPage() {
     e.preventDefault();
     if (form.name.trim().length < 2) return toast.error("Enter your full name");
     if (!/^[6-9]\d{9}$/.test(form.phone)) return toast.error("Enter a valid 10-digit mobile number");
-    if (!form.birthDate) return toast.error("Enter your date of birth");
+    if (!form.birthDate || form.birthDate === today) return toast.error("Please select your date of birth");
     if (form.birthDate > maxBirth || form.birthDate < minBirth) return toast.error("Enter a valid date of birth");
     if (!form.email.trim()) return toast.error("Enter your email");
     if (!EMAIL_RE.test(form.email.trim())) return toast.error("Enter a valid email (like name@gmail.com)");
@@ -93,7 +95,7 @@ export default function RegisterPage() {
           <input value={form.phone} onChange={(e) => set("phone", e.target.value.replace(/\D/g, "").slice(0, 10))} placeholder="Mobile number (10 digits) *" inputMode="numeric" required className={input} />
           <label className="block text-xs text-gray-400">
             Date of birth *
-            <input value={form.birthDate} onChange={(e) => set("birthDate", e.target.value)} type="date" min={minBirth} max={maxBirth} required className={`${input} mt-1 [color-scheme:dark]`} />
+            <input value={form.birthDate} onChange={(e) => set("birthDate", e.target.value)} type="date" min={minBirth} max={today} required className={`${input} mt-1 [color-scheme:dark]`} />
           </label>
           <input value={form.email} onChange={(e) => set("email", e.target.value)} type="email" placeholder={verifyOn ? "Email * (we send a code here)" : "Email *"} required className={input} />
           <button disabled={busy} className="w-full rounded bg-brand-red py-2 font-bold text-white disabled:opacity-60">{busy ? "Sending..." : verifyOn ? "Send OTP" : "Continue"}</button>

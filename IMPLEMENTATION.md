@@ -387,3 +387,4 @@ Not done (listed as later ideas): cron for expiry, "shop opens at", sticky mobil
 - postcss.config.js -> postcss.config.cjs, tailwind.config.js -> tailwind.config.cjs (they use module.exports).
 - Build passes.
 - 2027-01-01 (main): Password rule simplified to at least 6 characters, anything allowed (no upper/lower/number/special rules). Confirm password must still match. Applies to sign-up and forgot password.
+- 2027-01-01 (main): Sign-up date of birth now starts on today's date (calendar opens on the current month, not 1916). The customer must pick their real birthday: today is refused ("Please select your date of birth"), and the server still needs age 5-110.
