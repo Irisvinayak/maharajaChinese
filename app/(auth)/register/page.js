@@ -59,7 +59,7 @@ export default function RegisterPage() {
 
   async function createAccount(e) {
     e.preventDefault();
-    if (!passwordOk(password)) return toast.error("Please make the password stronger (see the list)");
+    if (!passwordOk(password)) return toast.error("Password must be at least 6 characters");
     if (password !== confirm) return toast.error("Passwords do not match");
     setBusy(true);
     const r = await api("/api/auth/register", { method: "POST", body: { ...form, email: form.email.trim(), password, confirmPassword: confirm, token } });

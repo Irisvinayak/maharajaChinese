@@ -18,7 +18,7 @@ const call = async (cookie, method, path, body) => (await fetch(BASE + path, { m
 
 await mongoose.connect(process.env.MONGODB_URI);
 const users = mongoose.connection.db.collection("users");
-await users.deleteMany({ phone: PHONE });
+await users.deleteMany({ phone: { $in: [PHONE, "6000000776"] } });
 
 const good = { name: "Reg Test", phone: PHONE, email: "regtest.maharaja@example.com", birthDate: "1995-06-15", password: "Strong@123", confirmPassword: "Strong@123" };
 // Each attempt comes from a different (fake) network so the 10-per-hour sign-up limit does not get in the way
@@ -26,8 +26,10 @@ let ipN = 0;
 const reg = async (over) =>
   (await fetch(`${BASE}/api/auth/register`, { method: "POST", headers: { "content-type": "application/json", "x-vercel-forwarded-for": `10.9.8.${++ipN}` }, body: JSON.stringify({ ...good, ...over }) })).json();
 try {
-  let r = await reg({ password: "weakpass", confirmPassword: "weakpass" });
-  check("weak password refused", !r.success && /uppercase/.test(r.error), r.error);
+  let r = await reg({ password: "12345", confirmPassword: "12345" });
+  check("password under 6 characters refused", !r.success && /6 characters/.test(r.error), r.error);
+  r = await reg({ phone: "6000000776", email: "simplepw.maharaja@example.com", password: "123456", confirmPassword: "123456" });
+  check("simple 6-digit password allowed (numbers only)", r.success, r.error);
   r = await reg({ password: "Strong@12", confirmPassword: "Strong@13" });
   check("passwords must match", !r.success && /match/i.test(r.error), r.error);
   r = await reg({ email: "name@gmail" });
@@ -63,7 +65,7 @@ try {
   await call(admin, "POST", "/api/customers/new");
   check("opening Customers clears the badge", (await users.findOne({ phone: PHONE }))?.adminSeen === true);
 } finally {
-  await users.deleteMany({ phone: PHONE });
+  await users.deleteMany({ phone: { $in: [PHONE, "6000000776"] } });
   console.log(`\n${pass} passed, ${fail} failed. Test user removed.`);
   await mongoose.disconnect();
 }

@@ -386,3 +386,4 @@ Not done (listed as later ideas): cron for expiry, "shop opens at", sticky mobil
 - package.json now has "type": "module", so `npm run seed` and the scripts work on older Node versions too.
 - postcss.config.js -> postcss.config.cjs, tailwind.config.js -> tailwind.config.cjs (they use module.exports).
 - Build passes.
+- 2027-01-01 (main): Password rule simplified to at least 6 characters, anything allowed (no upper/lower/number/special rules). Confirm password must still match. Applies to sign-up and forgot password.

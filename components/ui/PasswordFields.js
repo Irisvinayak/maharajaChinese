@@ -16,7 +16,7 @@ export default function PasswordFields({ password, confirm, onPassword, onConfir
         <input value={password} onChange={(e) => onPassword(e.target.value)} type={show ? "text" : "password"} placeholder="New password" autoComplete="new-password" required maxLength={72} className={input} />
         <button type="button" onClick={() => setShow((s) => !s)} className="absolute right-2 top-1/2 -translate-y-1/2 text-xs text-brand-gold">{show ? "Hide" : "Show"}</button>
       </div>
-      <ul className="grid grid-cols-1 gap-x-3 gap-y-0.5 text-xs sm:grid-cols-2">
+      <ul className="text-xs">
         {PASSWORD_RULES.map(([re, label]) => {
           const ok = re.test(password);
           return (

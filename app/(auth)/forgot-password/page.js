@@ -40,7 +40,7 @@ function ForgotPasswordForm() {
 
   async function reset(e) {
     e.preventDefault();
-    if (!passwordOk(password)) return toast.error("Please make the password stronger (see the list)");
+    if (!passwordOk(password)) return toast.error("Password must be at least 6 characters");
     if (password !== confirm) return toast.error("Passwords do not match");
     setBusy(true);
     const r = await api("/api/auth/reset", { method: "POST", body: { email: email.trim(), password, confirmPassword: confirm, token } });

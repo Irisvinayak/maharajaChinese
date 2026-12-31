@@ -49,7 +49,7 @@ try {
   check("wrong code refused", !(await call("/api/auth/otp/verify", { email: PHONE, purpose: "reset", code: "000000" })).success);
   const v = await call("/api/auth/otp/verify", { email: PHONE, purpose: "reset", code: "123456" });
   check("right code (typed phone) gives a token", v.success && v.data.token, v.error);
-  check("weak new password refused", !(await call("/api/auth/reset", { email: PHONE, password: "weak", confirmPassword: "weak", token: v.data?.token })).success);
+  check("password under 6 characters refused", !(await call("/api/auth/reset", { email: PHONE, password: "weak", confirmPassword: "weak", token: v.data?.token })).success);
   check("mismatched confirm refused", !(await call("/api/auth/reset", { email: PHONE, password: NEW, confirmPassword: "NewPass@457", token: v.data?.token })).success);
   check("token for another account refused", !(await call("/api/auth/reset", { email: "9999999998", password: NEW, confirmPassword: NEW, token: v.data?.token })).success);
   const r = await call("/api/auth/reset", { email: PHONE, password: NEW, confirmPassword: NEW, token: v.data?.token });
